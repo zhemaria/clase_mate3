@@ -226,7 +226,7 @@
 <li>Identificar valores atípicos usando la regla 1.5 × IQR.</li>
 <li>Interpretar la dispersión y comparar dos distribuciones.</li>
 </ul>
-</div><nav aria-labelledby="indice-titulo" class="indice" id="indice"><h2 id="indice-titulo">Contenido de la lección</h2><ol><li><a href="#s-1-los-cinco-valores-clave">1. Los cinco valores clave</a></li><li><a href="#s-2-construir-el-diagrama">2. Construir el diagrama</a></li><li><a href="#s-3-el-rango-intercuartilico-iqr">3. El rango intercuartílico (IQR)</a></li><li><a href="#s-4-valores-atipicos-outliers">4. Valores atípicos (outliers)</a></li><li><a href="#s-5-interpretar-y-comparar">5. Interpretar y comparar</a></li><li><a href="#s-tarea">Tarea</a></li><li><a href="#s-quiz-de-la-leccion-7-2">Quiz de la lección 7.2</a></li><li><a href="#s-rubrica-analitica-de-la-leccion">Rúbrica analítica de la lección</a></li><li><a href="#s-cierre-y-enlace-con-la-proxima-leccion">Cierre y enlace con la próxima lección</a></li></ol></nav>
+</div><nav aria-labelledby="indice-titulo" class="indice" id="indice"><h2 id="indice-titulo">Contenido de la lección</h2><ol><li><a href="#s-1-los-cinco-valores-clave">1. Los cinco valores clave</a></li><li><a href="#s-3-el-rango-intercuartilico-iqr">2. El rango intercuartílico (IQR)</a></li><li><a href="#s-2-construir-el-diagrama">3. Construir el diagrama</a></li><li><a href="#s-4-valores-atipicos-outliers">4. Valores atípicos (outliers)</a></li><li><a href="#s-5-interpretar-y-comparar">5. Interpretar y comparar</a></li><li><a href="#s-tarea">Tarea</a></li><li><a href="#s-quiz-de-la-leccion-7-2">Quiz de la lección 7.2</a></li><li><a href="#s-rubrica-analitica-de-la-leccion">Rúbrica analítica de la lección</a></li><li><a href="#s-cierre-y-enlace-con-la-proxima-leccion">Cierre y enlace con la próxima lección</a></li></ol></nav>
 <div class="bloque">
 <p><strong>Conexión con la lección anterior.</strong> La Lección 7.1 midió cuánto cabe en un cuerpo sólido. Esta lección cambia el foco hacia los <strong>datos</strong>: cómo resumir un conjunto de números para verlo de un vistazo. El <strong>diagrama de caja y bigotes</strong> muestra, en una sola imagen, dónde se concentran los datos, qué tan dispersos están y si hay valores fuera de lo común.</p>
 </div>
@@ -273,7 +273,32 @@
     </span>
   </a>
 
-<h2 class="seccion" id="s-2-construir-el-diagrama">2. Construir el diagrama</h2>
+<h2 class="seccion" id="s-3-el-rango-intercuartilico-iqr">2. El rango intercuartílico (IQR)</h2>
+<div class="bloque">
+<p>El <strong>rango intercuartílico</strong> mide qué tan dispersa está la mitad central de los datos. Se calcula restando:</p>
+<p class="formula">IQR = Q3 − Q1</p>
+<div class="ejemplo">
+<span class="et">Ejemplo 1 · Calcular el IQR</span>
+<p>En el diagrama de arriba, Q1 = 25 y Q3 = 55. ¿Cuál es el IQR?</p>
+<div class="paso"><span class="n">1</span> Se resta: 55 − 25.</div>
+<p><strong>Respuesta:</strong> el IQR es 30. Es el ancho de la caja.</p>
+</div>
+<div class="caja-tip">
+<strong>El IQR resiste a los extremos:</strong> a diferencia del rango total (máx − mín), el IQR no se ve afectado por uno o dos valores muy grandes o muy pequeños, porque solo mira el 50% central. Por eso es una medida de dispersión confiable.
+    </div>
+</div>
+
+  <a class="enlace-interactivo" href="https://zhemaria.github.io/algebra/n3-l7-2.html#iqr" target="_blank" rel="noopener noreferrer"
+     aria-label="Abrir el interactivo: el rango intercuartílico (se abre en una pestaña nueva)">
+    <span class="ei-icono" aria-hidden="true">🔗</span>
+    <span class="ei-cuerpo">
+      <span class="ei-titulo">Refuerce con el interactivo: el rango intercuartílico</span>
+      <span class="ei-sub">Calcule el IQR y relaciónelo con los porcentajes de datos.</span>
+      <span class="ei-cta">Abrir el interactivo <span aria-hidden="true">›</span></span>
+    </span>
+  </a>
+
+<h2 class="seccion" id="s-2-construir-el-diagrama">3. Construir el diagrama</h2>
 <div class="bloque">
 <p>El procedimiento sigue cinco pasos ordenados.</p>
 <table class="reglas">
@@ -293,7 +318,7 @@
 </tbody>
 </table>
 <div class="ejemplo">
-<span class="et">Ejemplo 1 · Hallar la mediana</span>
+<span class="et">Ejemplo 2 · Hallar la mediana</span>
 <p>Para los datos 2, 4, 6, 8, 10, ¿cuál es la mediana?</p>
 <div class="paso"><span class="n">1</span> Ya están ordenados; hay cinco valores, así que el central es el tercero.</div>
 <p><strong>Respuesta:</strong> la mediana es 6.</p>
@@ -337,31 +362,6 @@
     <span class="ei-cuerpo">
       <span class="ei-titulo">Refuerce con el interactivo: construir el diagrama</span>
       <span class="ei-sub">Trace la caja y los bigotes a partir de los cinco valores.</span>
-      <span class="ei-cta">Abrir el interactivo <span aria-hidden="true">›</span></span>
-    </span>
-  </a>
-
-<h2 class="seccion" id="s-3-el-rango-intercuartilico-iqr">3. El rango intercuartílico (IQR)</h2>
-<div class="bloque">
-<p>El <strong>rango intercuartílico</strong> mide qué tan dispersa está la mitad central de los datos. Se calcula restando:</p>
-<p class="formula">IQR = Q3 − Q1</p>
-<div class="ejemplo">
-<span class="et">Ejemplo 2</span>
-<p>En el diagrama de arriba, Q1 = 25 y Q3 = 55. ¿Cuál es el IQR?</p>
-<div class="paso"><span class="n">1</span> Se resta: 55 − 25.</div>
-<p><strong>Respuesta:</strong> el IQR es 30. Es el ancho de la caja.</p>
-</div>
-<div class="caja-tip">
-<strong>El IQR resiste a los extremos:</strong> a diferencia del rango total (máx − mín), el IQR no se ve afectado por uno o dos valores muy grandes o muy pequeños, porque solo mira el 50% central. Por eso es una medida de dispersión confiable.
-    </div>
-</div>
-
-  <a class="enlace-interactivo" href="https://zhemaria.github.io/algebra/n3-l7-2.html#iqr" target="_blank" rel="noopener noreferrer"
-     aria-label="Abrir el interactivo: el rango intercuartílico (se abre en una pestaña nueva)">
-    <span class="ei-icono" aria-hidden="true">🔗</span>
-    <span class="ei-cuerpo">
-      <span class="ei-titulo">Refuerce con el interactivo: el rango intercuartílico</span>
-      <span class="ei-sub">Calcule el IQR y relaciónelo con los porcentajes de datos.</span>
       <span class="ei-cta">Abrir el interactivo <span aria-hidden="true">›</span></span>
     </span>
   </a>
